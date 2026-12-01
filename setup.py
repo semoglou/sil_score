@@ -2,8 +2,8 @@ from setuptools import setup, find_packages
 
 setup(
     name="sil-score",
-    version="0.1.8",
-    description="Exact and approximate silhouette scoring with micro, macro, and weighted cluster averages.",
+    version="0.2.0",
+    description="Exact and approximate silhouette scoring with micro and macro aggregation, cluster-level analysis, and visualization.",
     long_description=open("README.md", encoding="utf-8").read(),
     long_description_content_type="text/markdown",
     author="Aggelos Semoglou",
@@ -14,6 +14,8 @@ setup(
     install_requires=[
         "numpy>=1.21",
         "scikit-learn>=1.0",
+        "scipy>=1.7",
+        "matplotlib>=3.5",
     ],
     classifiers=[
         "Development Status :: 3 - Alpha",
