@@ -569,31 +569,6 @@ Both aggregation methods are available for exact and approximate silhouette scor
 
 ---
 
-## Migrating from v0.1.x to v0.2.0
-
-Version 0.2.0 introduces a unified API for silhouette computation, aggregation, cluster-level analysis, and visualization.
-
-The previous micro and macro functions have been replaced by the unified `sil_score` function.
-
-| Previous API | New API |
-|---|---|
-| `micro_sil_score(X, labels)` | `sil_score(X, labels, agg="micro")` |
-| `macro_sil_score(X, labels)` | `sil_score(X, labels, agg="macro")` |
-| Separate micro and macro calls | `sil_score(X, labels, agg="both")` |
-
-The `weighted_macro_sil_score` function has been removed from the public API.
-
-The `sil_samples` and `sil_approximation_report` functions retain their existing interfaces.
-
-Two new functions are introduced:
-
-- `sil_cluster_scores` for individual cluster silhouette scores.
-- `sil_plot` for silhouette visualization.
-
-Version 0.2.0 preserves the numerical behavior of exact and approximate silhouette computation across the tested regression cases. Minor floating-point differences may occur in macro aggregation due to the updated aggregation implementation.
-
----
-
 ## Requirements
 
 `sil-score` requires Python 3.8 or later and depends on:
