@@ -577,7 +577,7 @@ Both aggregation methods are available for exact and approximate silhouette scor
 
 For a complete walkthrough of the package, including practical examples,
 silhouette visualizations, and computational performance benchmarks,
-see the [tutorial notebook](tutorial.ipynb).
+see the [tutorial notebook](https://github.com/semoglou/sil_score/blob/main/tutorial/tutorial.ipynb).
 
 ---
 
