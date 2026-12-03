@@ -453,6 +453,10 @@ sil_plot(
 plt.show()
 ```
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/semoglou/sil_score/main/tutorial/silplot.png" alt="Silhouette analysis with sil-score" width="900">
+</p>
+
 The visualization can be generated using either exact or approximate silhouette scores, without changing the plotting workflow.
 
 ---
@@ -566,6 +570,14 @@ When all clusters have the same size, micro and macro aggregation are mathematic
 When cluster sizes differ, micro aggregation gives greater influence to larger clusters, while macro aggregation gives equal importance to every cluster.
 
 Both aggregation methods are available for exact and approximate silhouette scores.
+
+---
+
+## Tutorial
+
+For a complete walkthrough of the package, including practical examples,
+silhouette visualizations, and computational performance benchmarks,
+see the [tutorial notebook](tutorial.ipynb).
 
 ---
 
